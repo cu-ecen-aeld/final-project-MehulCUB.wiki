@@ -45,7 +45,7 @@ Yocto repository with associated client code will be hosted [here](https://githu
 Additional code will be hosted [here](https://github.com/cu-ecen-aeld/final-project-support-bjorn-mehul)
 
 # Group Overview
-The planned division of work between team members is described below, which is subject to change during development
+The planned division of work between team members is described below, which is subject to change during the development
 
 ## Team project members:
 * Bjorn Nelson:
@@ -58,4 +58,4 @@ The planned division of work between team members is described below, which is s
   * client-server communication, MQTT integration
 
 # Schedule Page
-[Link to schedule](https://github.com/cu-ecen-aeld/final-project-bjornhnelson/wiki/Schedule-Page)
+[Link to schedule](https://github.com/cu-ecen-aeld/final-project-MehulCUB/wiki/Schedule-Page)
