@@ -6,7 +6,7 @@ Buildroot and Yocto are tools that can build a Linux image for various types of 
 The goal of the project is to implement client-server communication for realtime BME280 sensor data between Raspberry Pi boards. Integration of a camera module with some basic image processing functionality (adjustments to contrast, exposure, saturation, etc.) will also be part of the overall system. The motivation of the project is to interface device drivers using both Buildroot and Yocto, as well as explore the tradeoffs between socket communication vs. the MQTT protocol.
 
 ## Block Diagram
-![Block Diagram](https://github.com/cu-ecen-aeld/final-project-MehulCUB/blob/main/Project_files/block_diagram.png)
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-MehulCUB/blob/master/Project_files/block_diagram.png)
 
 # Target Build System
 We will use Buildroot as a target build system for the server board and Yocto as a target build system for the client board.
