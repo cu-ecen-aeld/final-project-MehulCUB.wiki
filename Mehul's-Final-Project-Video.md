@@ -1,9 +1,9 @@
 # Overview
 
-This page provide's an overview of Bjorn's contribution to the AESD home security system final project
+This page provide's an overview of Mehul's contribution to the AESD home security system final project
 
 # Video Outline
-See https://youtu.be/qL7xUJa4x3U
+See 
 
 The video demonstrates:
 * MQTT communication between client and server
@@ -16,7 +16,6 @@ My most difficult challenges when implementing this project were:
 * Changes on GitHub to linux-firmware-rpidistro recipe within meta-raspberry layer temporarily broke our Yocto build midway through the project
 * We had to hard-reset to the very initial stage and start developing the build script again
 * For BME-280 Sensor interfacing - Linux implementation on C programming, calibration implementation was hard, and related libaray available online were outdated, and was not supported, which made sensor output still and values were not changing.  Code worked properly on raspbian but did not worked on Yocto because of dependencies. It took a lot of time to figure out.
-* 
 
 
 ## Lessons Learned
