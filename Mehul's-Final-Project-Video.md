@@ -2,7 +2,8 @@
 
 This page provides an overview of Mehul's contribution to the AESD home security system final project
 
-# Video Outline : https://drive.google.com/drive/folders/1RcmOH942X94AzbMPhFvFfMlWr88b5qwX
+# Video Outline :
+ https://drive.google.com/drive/folders/1RcmOH942X94AzbMPhFvFfMlWr88b5qwX
 See 
 
 The video demonstrates:
