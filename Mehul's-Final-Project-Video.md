@@ -21,10 +21,12 @@ My most difficult challenges when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* How to build Yocto image flash them onto an SD card for specific hardware
-* Adding x11, camera driver, i2c, UART support in Yocto 
-* writing Build script step by step for custom image development  
-* How to implement camera capturing using  inbuilt V4l2 linux driver 
-* How to interface I2C based sensor can implement interfacing similar I2C based sensor on Linux (Yocto)
+* How to build Yocto images flash them onto an SD card for specific hardware
+* Adding x11, GUI, camera drivers, image compression tools, I2C, UART, SSH, wifi support in Yocto 
+* Writing Build script step by step for custom image development 
+* Got knowledge of different layers in Yocto and its requirement for specific hardware  
+* Writing custom recipes for Yocto for adding different types of application packages
+* How to implement camera capturing using  inbuilt V4l2 Linux driver 
+* How to interface I2C based sensor, and how I can implement interfacing similar I2C based sensor on Linux (Yocto)
 * How to implement MQTT data transfer using the mosquitto message broker and Paho MQTT Python library
-* How using an operating system like Raspbian can help speed up development when testing new features or peripherals
+* Most importantly, for Yocto It is best to learn python, as easy to get wide support for python based application development, while working on C I could not get relevant support for it, and getting blocked for not getting the dependent package. specifically, for the MQTT C package, I tried adding C by adding MQTT paho c library package, but the application code, to get it working was quite confusing as it had many dependency libraries. I tested MQTT message communication using C program it worked correctly. 
