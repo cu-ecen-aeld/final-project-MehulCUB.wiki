@@ -9,7 +9,7 @@ The video demonstrates:
 * BME280 Sensor on Yocto based Raspberry Pi 
 * Camera Capturing working on on Yocto based Raspberry Pi  
 * Display image in .ppm and .jpg format, image compression 
-* Mehul's contributions to the project
+* My contributions to the project
 
 ## Challenges
 My most difficult challenges when implementing this project were:
