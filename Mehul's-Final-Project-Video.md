@@ -20,8 +20,8 @@ My most difficult challenges when implementing this project were:
 
 * Changes on GitHub to linux-firmware-rpidistro recipe within meta-raspberry layer temporarily broke our Yocto build midway through the project
 * We had to hard-reset to the very initial stage and start developing the build script again
-* For BME-280 Sensor interfacing - Linux implementation on C programming, calibration implementation was hard, and related libaray available online were outdated, and was not supported, which made sensor output still and values were not changing.  Calibration Code  Implementation worked properly on raspbian but did not work on Yocto because of dependencies branch was dead which had -lwiringpi library support was missing for yocto. It took a lot of time to figure out.
-* While working on C code for MQTT communication, I could not get relevant support for it, and getting blocked for not finding the dependent package. specifically, for the MQTT C package, I tried adding C by adding MQTT paho c library package, but the application code, to get it working was quite confusing as it had many dependency libraries. I tested MQTT message communication using C program it worked correctly. 
+* For BME-280 Sensor interfacing - Linux implementation on C programming, calibration implementation was hard, and related libaray available online were outdated, and was not supported, which made sensor output still and values were not changing.  Calibration Code  Implementation worked properly on raspbian but did not work on Yocto because of dependencies branch was dead which had -lwiringpi library support was missing for yocto. It took a lot of time to figure out calibration implementation on it.
+* Specifically, for the MQTT C package, I tried adding C by adding MQTT paho c library package, but the application code, to get it working was quite confusing as it had many dependency libraries. I tested MQTT message communication using C program it worked correctly. While working on C code for MQTT communication, I could not get relevant support for it, and got blocked for not finding the dependent package.  
 
 
 ## Lessons Learned
@@ -33,5 +33,5 @@ The most important topics I learned from this project were:
 * Writing custom recipes for Yocto for adding different types of application packages
 * How to implement camera capturing using  inbuilt V4l2 Linux driver 
 * How to interface I2C based sensor, and how I can implement interfacing similar I2C based sensor on Linux (Yocto)
-* How to implement MQTT data transfer using the mosquitto message broker and Paho MQTT Python library
+* How to implement MQTT data transfer using message broker and Paho MQTT Python library
 * Most importantly, for Yocto It is best to learn python, as easy to get wide support for python based application development. 
