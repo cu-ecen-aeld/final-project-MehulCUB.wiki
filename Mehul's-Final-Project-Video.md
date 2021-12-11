@@ -8,10 +8,12 @@ This page provides an overview of Mehul's contribution to the AESD home security
  
 
 The video demonstrates:
-* BME280 Sensor on Yocto based Raspberry Pi 
-* Camera Capturing working on on Yocto based Raspberry Pi  
+* Interfacing of I2C based BME280 Sensor on Yocto based Raspberry Pi 
+* Camera Interfacing and Capturing images working on Yocto based Raspberry Pi  
+* X11 GUI Support for Yocto based Raspberry Pi
 * Display image in .ppm and .jpg format, image compression 
-* My contributions to the project
+* MQTT communication between Server and Publisher Raspberry Pi
+* Mehul's contributions to the project
 
 ## Challenges
 My most difficult challenges when implementing this project were:
